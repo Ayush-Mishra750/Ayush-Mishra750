@@ -57,10 +57,7 @@
 - LangChain  
 - LLM APIs (OpenAI / OpenRouter)  
 - Speech-to-Text Pipelines  
-
-
 ---
-
 ## 🎯 Current Focus
 
 - Strengthening **Data Structures & Algorithms**
@@ -80,5 +77,10 @@
 - 📧 Email: [ayushmishra270306@gmail.com@gmail.com](mailto:ayushmishra270306@gmail.com)
 - 💼 LinkedIn: [Ayush Mishra](https://www.linkedin.com/in/ayush-mishra270306/)
 - Leetcode: [Ayush Mishra](https://leetcode.com/u/Ayush-Mishra_123/)
+<div align="center"> 
+<h2 align="center">Leetcode Info<h2>  
 
----
+  
+<a href="https://leetcode.com/Ayush-Mishra_123/" target="_blank">
+  <img src="https://leetcard.jacoblin.cool/Ayush-Mishra_123?theme=dark&font=baloo&ext=contest" />
+</a>
