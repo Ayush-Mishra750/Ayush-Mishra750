@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-- I'm third year student focused on building **real-world, production-style systems**
+- I'm final year student focused on building **real-world, production-style systems**
 -  Interest in ** problem solving ,Full-Stack Development, and AI-integrated workflows**
 - Currently preparing for **internships and product-based roles**
 
